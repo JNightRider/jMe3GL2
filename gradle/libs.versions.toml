@@ -2,7 +2,7 @@
 
 [versions]
 
-jmonkeyengineVersion = "3.9.0-stable"
+jmonkeyengineVersion = "3.10.0-stable"
 jreleaserVersion     = "1.27.0"
 box2djniVersion      = "2.1.1"
 dyn4jVersion         = "6.0.0"
